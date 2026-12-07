@@ -1,16 +1,44 @@
-## Hi there 👋
+# Assignment Expert
 
-<!--
-**officialassignmentexpert/officialassignmentexpert** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Academic guidance. Clear explanations. Ethical support.**
 
-Here are some ideas to get you started:
+Assignment Expert helps students develop the knowledge and confidence needed to complete their own academic work successfully.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Our Mission
+
+To bridge the gap between academic challenges and independent achievement through structured guidance, constructive feedback, and personalized learning support.
+
+## 🛠️ Areas of Support
+
+- Academic writing and research
+- Essays and literature reviews
+- Programming and technical assignments
+- Data analysis and laboratory reporting
+- Mathematics and statistical modeling
+- Thesis and dissertation planning
+- Capstone projects and case studies
+- APA, MLA, Harvard, and IEEE formatting
+- Proofreading and structural feedback
+
+## 🤝 How We Support You
+
+1. Share your requirements, rubric, and learning goals.
+2. Receive subject-specific guidance.
+3. Work through explanations, examples, and actionable feedback.
+4. Refine your independent work and improve your understanding.
+
+## 🛡️ Academic Integrity
+
+We are committed to ethical, transparent academic support. Our services focus on tutoring, study guidance, editing, and feedback—not completing graded work on a student’s behalf.
+
+## 📬 Contact
+
+- 📧 Email: assignmentexpert826@gmail.com
+- 📸 Instagram: https://www.instagram.com/officialassignmentexpert?utm_source=qr&bqrl=MWpodXV0emNzb3Iydw%3D%3D
+
+---
+
+<p align="center">
+  <strong>Study smarter. Understand deeper. Learn with integrity.</strong>
+</p>
+
